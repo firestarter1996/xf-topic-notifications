@@ -2,6 +2,10 @@
 
 A plugin for Nagram XF. In a forum group, reading or replying in one topic clears that topic and nothing else. Every other topic keeps its own unread count and its notifications.
 
+## Now part of Topics
+
+Since 12-10-2026 this plugin lives inside the **Topics** plugin in Nagram XF, with its own on and off switch in that plugin's settings. Every setting carried over.
+
 ## Why I made it
 
 I keep a forum group with a topic per project. In stock Nagram XF (and stock Telegram), opening one topic or sending a message in it wipes the notifications of every topic in that group. I lost track of messages that way. This plugin fixes it.
